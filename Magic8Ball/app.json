@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Magic 8 Ball",
+    "slug": "magic-8-ball",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": true,
+    "platforms": ["android", "ios"]
+  }
+}
